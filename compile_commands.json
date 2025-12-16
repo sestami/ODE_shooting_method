@@ -1,0 +1,7 @@
+[
+    {
+        "command": "c++ -c -o main.o -I./ -Wall -Wextra -Werror ./main.cpp",
+        "directory": "./",
+        "file": "./main.cpp"
+    }
+]

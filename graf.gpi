@@ -1,0 +1,12 @@
+reset
+set key spacing 6
+set key right below
+set grid
+titulek1="data" 
+set pointsize 2
+plot [:] 'data.txt' using 1:2 with lines title titulek1
+set terminal png 
+set output 'graf.png'
+replot
+set output
+
